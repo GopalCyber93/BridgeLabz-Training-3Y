@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q10 Registration</title>
+  <link rel="stylesheet" href="../style.css">
+  
+</head>
+<body>
+  <header class="site-header"><h1>Q10 Registration</h1><p><a style="color:white" href="../index.html">← Back to assignment index</a></p></header>
+  <main class="container">
+    <section class="panel">
+  <h2>Create an Account</h2>
+  <form id="registrationForm" novalidate>
+    <label for="name">Full Name</label>
+    <input id="name" name="name" type="text" placeholder="Enter your full name">
+    <label for="email">Email Address</label>
+    <input id="email" name="email" type="email" placeholder="name@example.com">
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" placeholder="At least 8 characters">
+    <label for="confirmPassword">Confirm Password</label>
+    <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Re-enter password">
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+  </form>
+  <p id="formMessage" aria-live="polite"></p>
+  <p class="muted">For this front-end demonstration, email uniqueness is checked against registrations stored in this browser.</p>
+</section>
+  </main>
+  <footer>Assignment 9 · jQuery</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

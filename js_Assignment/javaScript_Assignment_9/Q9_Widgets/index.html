@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q9 Widgets</title>
+  <link rel="stylesheet" href="../style.css">
+  
+</head>
+<body>
+  <header class="site-header"><h1>Q9 Widgets</h1><p><a style="color:white" href="../index.html">← Back to assignment index</a></p></header>
+  <main class="container">
+    <section class="panel">
+  <h2>Dashboard — Multiple jQuery Versions</h2>
+  <p class="notice">This page loads jQuery 3.7.1 and 2.2.4. noConflict(true) assigns each version its own variable.</p>
+  <section class="demo-card" id="carouselWidget">
+    <h3>Carousel (jQuery version 1)</h3>
+    <div id="slideText" class="notice">Slide 1 — Welcome to the dashboard</div>
+    <button id="nextSlide">Next Slide</button>
+  </section>
+  <section class="demo-card" id="notificationWidget">
+    <h3>Notifications (jQuery version 2)</h3>
+    <button id="openModal">Open Notification</button>
+    <button id="closeModal">Close Notification</button>
+    <div id="notificationModal" class="notice" style="display:none">You have successfully opened the notification modal.</div>
+  </section>
+  <section class="demo-card" id="activeWidget">
+    <h3>Active Widget (jQuery version 1)</h3>
+    <p>Click this widget to highlight it.</p>
+  </section>
+  <section class="demo-card" id="tooltipWidget" title="Tooltip attached using jQuery version 2">
+    <h3>Tooltip (jQuery version 2)</h3>
+    <p>Hover over this widget to display its tooltip.</p>
+  </section>
+  <p id="versionStatus" class="muted"></p>
+</section>
+  </main>
+  <footer>Assignment 9 · jQuery</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

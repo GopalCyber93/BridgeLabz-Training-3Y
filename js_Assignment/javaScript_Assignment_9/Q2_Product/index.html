@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q2 Product</title>
+  <link rel="stylesheet" href="../style.css">
+  
+</head>
+<body>
+  <header class="site-header"><h1>Q2 Product</h1><p><a style="color:white" href="../index.html">← Back to assignment index</a></p></header>
+  <main class="container">
+    <section class="panel">
+  <h2>Featured Products</h2>
+  <p class="muted">Click a product to highlight it. Hover to see details. Use the heart to favorite.</p>
+  <div class="product-grid">
+    <article class="product" data-stock="in">
+      <button class="favorite" aria-label="Favorite product">♡</button><h3>Wireless Headphones</h3><p>₹1,999</p><p class="details">Bluetooth 5.3 · 30-hour battery · Noise reduction.</p>
+    </article>
+    <article class="product discounted" data-discount="20%" data-stock="in">
+      <button class="favorite" aria-label="Favorite product">♡</button><h3>Smart Watch</h3><p>₹2,499 <strong>(20% off)</strong></p><p class="details">Fitness tracking · Heart-rate monitor · Water resistant.</p>
+    </article>
+    <article class="product" data-stock="out">
+      <button class="favorite" aria-label="Favorite product">♡</button><h3>Bluetooth Speaker</h3><p>₹1,299</p><p class="details">Portable speaker · Deep bass · 12-hour playtime.</p>
+    </article>
+    <article class="product discounted" data-discount="15%" data-stock="in">
+      <button class="favorite" aria-label="Favorite product">♡</button><h3>Gaming Mouse</h3><p>₹849 <strong>(15% off)</strong></p><p class="details">Adjustable DPI · RGB lighting · Ergonomic design.</p>
+    </article>
+    <article class="product" data-stock="in">
+      <button class="favorite" aria-label="Favorite product">♡</button><h3>USB-C Hub</h3><p>₹999</p><p class="details">Six ports · HDMI · Fast data transfer.</p>
+    </article>
+  </div>
+</section>
+  </main>
+  <footer>Assignment 9 · jQuery</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

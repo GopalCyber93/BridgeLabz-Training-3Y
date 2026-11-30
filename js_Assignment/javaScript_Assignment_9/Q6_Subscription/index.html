@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q6 Subscription</title>
+  <link rel="stylesheet" href="../style.css">
+  
+</head>
+<body>
+  <header class="site-header"><h1>Q6 Subscription</h1><p><a style="color:white" href="../index.html">← Back to assignment index</a></p></header>
+  <main class="container">
+    <section class="panel">
+  <h2>Event Subscription Panel</h2>
+  <p>Choose the topics for which you want to receive notifications.</p>
+  <div id="topics">
+    <button class="topic active">Technology News</button>
+    <button class="topic active">Workshops</button>
+    <button class="topic active">Campus Events</button>
+    <button class="topic active">Career Updates</button>
+    <button class="topic active">Webinars</button>
+  </div>
+  <div class="demo-card">
+    <label for="newTopic">Add a subscription topic</label>
+    <input id="newTopic" type="text" placeholder="e.g. Hackathons">
+    <button id="addTopic">Add Topic</button>
+    <label for="removeTopic">Remove a topic</label>
+    <select id="removeTopic"><option value="">Choose a topic</option></select>
+    <button id="removeSelected">Remove Selected Topic</button>
+  </div>
+  <p id="subscriptionStatus" class="notice" aria-live="polite">Notifications are enabled for active topics.</p>
+</section>
+  </main>
+  <footer>Assignment 9 · jQuery</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
